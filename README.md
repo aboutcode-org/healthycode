@@ -323,7 +323,9 @@ to chat with maintainers, contributors, and users.
  
 ## License
 
-The code is licensed under GPL-3.0-or-later. See [LICENSE](LICENSE).  
-  
+The code is mainly licensed under GPL-3.0-or-later. See [LICENSES/GPL-3.0-or-later.txt](LICENSES/GPL-3.0-or-later.txt).
+
+
+
 Data produced by HealthyCode is licensed under
 [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
