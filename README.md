@@ -186,7 +186,7 @@ access to a configured GrimoireLab instance and HealthyCode models.
 
 ## Run HealthyCode locally
 
-See  [Installation guide]/(deploy/README.md).
+See  [Installation guide](deploy/README.md).
 
 ## High Theory of Operations for HealthyCode
 
